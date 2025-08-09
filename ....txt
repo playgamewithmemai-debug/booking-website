@@ -1,0 +1,7 @@
+package.json
+package-lock.json   (หรือ yarn.lock)
+next.config.js      (ถ้ามี)
+pages/              (โฟลเดอร์)
+public/             (โฟลเดอร์)
+components/         (ถ้ามี)
+styles/             (ถ้ามี)
